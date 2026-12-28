@@ -505,6 +505,6 @@ x corp = 2026-12-27T11:07:35.125428+00:00
 wasp = 2026-12-27T21:12:37.663937+00:00
 
 [Misc]
-redflagdomains = 2026-12-27
+redflagdomains = 2026-12-28
 reminder = 2026-12-15
 
